@@ -10,7 +10,7 @@ Among other things, one can use this tool for:
 - collaborating in creative and interactive brainstorm sessions
 - viewing notes in virtual or augmented reality
 
-[Click here for a live demo](https://rawgit.com/g1eb/notes/master/)
+[Click here for a live demo](https://g1eb.github.io/notes/)
 
 
 #### Controls:
