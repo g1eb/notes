@@ -67,7 +67,8 @@ var groups = {
     var button = document.createElement('button');
     button.setAttribute('data-key', key);
     button.className = 'group-btn';
-    button.innerHTML = title;
+    // As text, not HTML: titles come from visitors and must not run as code
+    button.textContent = title;
     button.type = 'button';
     return button;
   },
