@@ -1,5 +1,7 @@
 # Notes
 
+[![Notes: screenshot of the live demo](social-preview.png)](https://g1eb.github.io/notes/)
+
 > **Organize notes in a virtual space**
 
 This virtual space is a general purpose interactive envornment for creating and managing textual data.
